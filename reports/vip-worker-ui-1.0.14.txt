@@ -1,0 +1,7 @@
+Pause verified through worker pipe; repeat reported AlreadyPaused; pause requests=1, resume requests=0.
+PASS website fixture: direct
+Pause verified through worker pipe; repeat reported AlreadyPaused; pause requests=1, resume requests=0.
+PASS website fixture: confirm
+Reloaded document in the same window: rejected, pause requests=0, resume requests=0.
+PASS website fixture: replacement
+PASS real Chromium UI Automation through the bounded pause worker

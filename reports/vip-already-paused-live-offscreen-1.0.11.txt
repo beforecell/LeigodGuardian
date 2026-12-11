@@ -1,0 +1,2 @@
+The official paused and resume labels were present in UI Automation but outside the viewport.
+FAIL live member page already-paused verification without invoking controls :: the real member page did not provide a verifiable already-paused state

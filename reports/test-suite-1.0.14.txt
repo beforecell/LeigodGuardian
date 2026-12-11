@@ -1,0 +1,126 @@
+PASS real OS processes: normal exit
+PASS real OS processes: abnormal exit
+PASS real OS processes: restart cancels countdown
+PASS real OS processes: multiple games and delay
+PASS process discovery names and Steam installation path
+PASS configuration round-trip, default and restart safety
+PASS mock adapter: bounded pre-delivery retry
+PASS mock adapter: ambiguous delivery never repeats
+PASS mock adapter: game resumes immediately before action
+PASS mock adapter: paused state must persist across reads
+   clientPid=20656 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=Running
+PASS actual UI Automation on Windows fixture: running to paused
+   clientPid=33044 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=Running
+PASS actual UI Automation on Windows fixture: confirmation dialog
+   clientPid=38676 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=Paused
+PASS actual UI Automation on Windows fixture: already paused
+   clientPid=27748 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=LoggedOut
+PASS actual UI Automation on Windows fixture: logged out
+   clientPid=10464 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=Running
+PASS actual UI Automation on Windows fixture: network failure
+   clientPid=31676 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=Running
+PASS actual UI Automation on Windows fixture: ignored action
+   clientPid=8016 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=2
+   uiaStage=classify end state=Unknown
+PASS actual UI Automation on Windows fixture: conflict
+   clientPid=7068 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=2
+   uiaStage=classify end state=Unknown
+PASS actual UI Automation on Windows fixture: duplicate
+   clientPid=38624 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+PASS actual UI Automation on Windows fixture: minimized
+   clientPid=13964 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+PASS actual UI Automation on Windows fixture: tray-like hidden
+PASS automatic pause: minimized window restored within the retry window
+PASS automatic pause: hidden window restored within the retry window
+PASS automatic pause: hidden window retry stops at its limit or when a game starts
+PASS automatic pause: replacement window cannot receive a deferred action
+   clientPid=38376 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=Running
+PASS actual UI Automation on Windows fixture: smaller window
+   clientPid=14452 elevated=False ownElevated=False dpi=96 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=Running
+PASS actual UI Automation on Windows fixture: 96 DPI surface
+   clientPid=32376 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=2
+   uiaStage=classify end state=CloseDialog
+PASS actual UI Automation on Windows fixture: close dialog safe refusal
+   clientPid=37608 elevated=False ownElevated=False dpi=144 class=WindowsForms10.Window.8.app.0.34f5582_r6_ad1
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=no-match
+   ocrTextPresent=True pauseLabel=True resumeLabel=False loginLabel=False
+PASS local Windows OCR: in-memory Chinese image and OCR-only action refusal
+PASS actual OS processes -> state machine -> real UIA fixture -> verified pause
+   Timed-out reader killed; a new reader returned the expected status in 757 ms
+PASS read-only helper times out and accepts a fresh process response
+PASS production WinForms timer: auto pause and verified log with a fixture and real game process
+PASS production WinForms timer: stalled status read recovers the same exit once
+PASS production WinForms timer: game restart cancels a waiting status retry
+PASS deferred automatic pause refuses a replaced window before any invocation
+PASS production dashboard retains a new game exit while the previous pause verifies
+PASS a blocked countdown cancels again on restart and expires if the client never frees up
+   Running, accepted=True, events=pause,closed, fixtureVisible=False
+PASS dashboard close button requests normal close after verified pause
+   Paused, accepted=True, events=closed, fixtureVisible=False
+PASS dashboard close button closes an already paused client without sending pause
+   Ignore, accepted=True, events=pause, fixtureVisible=True
+PASS dashboard close button keeps the client open when pause cannot verify
+   Running, accepted=False, events=, fixtureVisible=True
+PASS dashboard close prompt cancellation sends neither pause nor close
+PASS pause helper returns independently verified state through its bounded process
+PASS pause helper stops after an in-flight invocation hangs and does not reissue it
+PASS pause helper receives a cancellation during a blocked state read
+PASS pause helper independently checks a live monitored process
+PASS pause helper retains the expected webpage identity across process boundaries
+RESULT pass=45 fail=0

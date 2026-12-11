@@ -1,0 +1,6 @@
+Name: LeigodGuardian.exe
+File version: 1.0.14.0
+Bytes: 99328
+SHA256: 2BC7844BB1EDFE1DBE172B8584EBAA89E94E7B4651819539B98EBD626172055A
+PE subsystem: Windows GUI (2)
+Authenticode: NotSigned

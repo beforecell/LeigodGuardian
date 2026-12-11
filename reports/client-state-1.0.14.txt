@@ -1,0 +1,5 @@
+2026-12-10T18:01:16.6213502-08:00
+LeigodGuardian 1.0.14.0 SHA256=2BC7844BB1EDFE1DBE172B8584EBAA89E94E7B4651819539B98EBD626172055A
+desktop state=Hidden verified=false windowMatched=true documentMatched=false 雷神已最小化，请打开主窗口后重试
+website state=Unknown verified=false windowMatched=false documentMatched=false
+Both worker invocations were read-only.

@@ -1,0 +1,9 @@
+   Running, accepted=True, events=pause,closed, fixtureVisible=False
+PASS dashboard close button requests normal close after verified pause
+   Paused, accepted=True, events=closed, fixtureVisible=False
+PASS dashboard close button closes an already paused client without sending pause
+   Ignore, accepted=True, events=pause, fixtureVisible=True
+PASS dashboard close button keeps the client open when pause cannot verify
+   Running, accepted=False, events=, fixtureVisible=True
+PASS dashboard close prompt cancellation sends neither pause nor close
+RESULT pass=4 fail=0

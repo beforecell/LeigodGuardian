@@ -1,0 +1,76 @@
+﻿<!doctype html>
+<meta charset="utf-8">
+<title>守护会员网页测试</title>
+<style>body { margin: 32px; font: 18px "Microsoft YaHei UI", sans-serif; } dialog { padding: 24px; }</style>
+<p id="state">计时中</p>
+<a id="toggle" href="#pause">暂停</a>
+<button id="change">模拟另一会话暂停</button>
+<button id="replace">重新打开测试会员页</button>
+<p id="replacement"></p>
+<p id="count">暂停请求 0</p>
+<p id="unsafe">恢复请求 0</p>
+<p id="network"></p>
+<dialog id="dialog">
+  <p>确认暂停时长？</p>
+  <button id="confirm">确认暂停</button>
+</dialog>
+<script>
+const mode = new URLSearchParams(location.search).get('mode');
+const state = document.querySelector('#state');
+const toggle = document.querySelector('#toggle');
+const dialog = document.querySelector('#dialog');
+const network = document.querySelector('#network');
+let requests = 0;
+let resumes = 0;
+function paused() {
+  state.textContent = '已暂停';
+  toggle.textContent = '恢复';
+}
+toggle.addEventListener('click', async event => {
+  event.preventDefault();
+  if (state.textContent === '已暂停') {
+    document.querySelector('#unsafe').textContent = '恢复请求 ' + (++resumes);
+    return;
+  }
+  document.querySelector('#count').textContent = '暂停请求 ' + (++requests);
+  if (mode === 'offline') {
+    try {
+      const reply = await fetch('/pause-fixture', { method: 'POST', cache: 'no-store' });
+      if (!reply.ok) throw new Error('Unexpected pause response');
+      paused();
+    } catch (error) {
+      network.textContent = error instanceof TypeError ? '测试暂停网络连接失败' : '测试暂停 HTTP 响应失败';
+    }
+  } else if (mode === 'confirm') dialog.showModal();
+  else paused();
+});
+if (mode === 'offline')
+  fetch('/network-check', { cache: 'no-store' }).then(reply => reply.text()).then(result => {
+    if (result === 'online') network.textContent = '测试 HTTP 服务可达';
+  });
+document.querySelector('#confirm').addEventListener('click', () => {
+  dialog.close();
+  paused();
+});
+document.querySelector('#change').addEventListener('click', paused);
+document.querySelector('#replace').addEventListener('click', () => {
+  sessionStorage.setItem('fixture-replaced', 'yes');
+  location.reload();
+});
+if (sessionStorage.getItem('fixture-replaced') === 'yes')
+  document.querySelector('#replacement').textContent = '测试会员页已重新打开';
+if (mode === 'paused') paused();
+if (mode === 'scrolled') document.body.style.minHeight = '220vh';
+if (mode === 'automatic' || mode === 'status-conflict') state.textContent = '未暂停';
+if (mode === 'status-conflict') {
+  const otherState = state.cloneNode(true);
+  otherState.removeAttribute('id');
+  otherState.textContent = '已暂停';
+  state.after(otherState);
+}
+if (mode === 'conflict') {
+  const duplicate = toggle.cloneNode(true);
+  duplicate.removeAttribute('id');
+  toggle.after(duplicate);
+}
+</script>

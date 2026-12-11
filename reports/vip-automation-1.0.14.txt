@@ -1,0 +1,9 @@
+PASS website fixture: direct
+PASS website fixture: confirm
+PASS website fixture: paused
+PASS website fixture: conflict
+PASS website fixture: status-conflict
+PASS website fixture: race
+PASS website fixture: automatic
+PASS website fixture: replacement
+PASS Chrome website pause, verify, and refusal rules

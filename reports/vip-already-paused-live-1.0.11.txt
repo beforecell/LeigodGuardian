@@ -1,0 +1,3 @@
+Existing real VIP page: verified paused before and after check; same document; result=AlreadyPaused; invoke attempts=0.
+PASS live member page already-paused verification without invoking controls
+Restored the previous viewport after the read-only check.

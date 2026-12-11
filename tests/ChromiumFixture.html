@@ -1,0 +1,45 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>雷神测试窗口</title>
+<style>
+  body { margin: 0; font: 18px "Microsoft YaHei UI", sans-serif; background: #eef3fa; color: #172640; }
+  header { padding: 20px 32px; display: flex; justify-content: space-between; align-items: center; background: #fff; }
+  main { padding: 36px; }
+  button { font: inherit; min-width: 130px; padding: 9px 14px; }
+  dialog { min-width: 270px; border: 1px solid #9eb0cc; border-radius: 8px; }
+</style>
+<header><span>本地自动化测试</span><button id="duration" type="button">暂停时长</button></header>
+<main><p id="count">暂停动作次数 0</p><button id="external" type="button">模拟另一会话暂停</button></main>
+<dialog id="dialog">
+  <p>确定要暂停时长吗？</p>
+  <button id="confirm" type="button">确认暂停</button>
+</dialog>
+<script>
+  const duration = document.querySelector('#duration');
+  const confirmation = document.querySelector('#dialog');
+  const requireConfirmation = new URLSearchParams(location.search).get('mode') === 'confirm';
+  let actions = 0;
+  function pause() {
+    actions += 1;
+    duration.textContent = '开启时长';
+    document.querySelector('#count').textContent = '暂停动作次数 ' + actions;
+  }
+  duration.addEventListener('click', () => {
+    if (duration.textContent !== "暂停时长") {
+      document.querySelector('#count').textContent = '检测到意外的第二次调用';
+      return;
+    }
+    if (requireConfirmation) confirmation.showModal();
+    else pause();
+  });
+  document.querySelector('#external').addEventListener('click', () => {
+    duration.textContent = '开启时长';
+  });
+  document.querySelector('#confirm').addEventListener('click', () => {
+    confirmation.close();
+    pause();
+  });
+</script>
+</html>

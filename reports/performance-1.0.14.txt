@@ -1,0 +1,7 @@
+Candidate EXE SHA256=2BC7844BB1EDFE1DBE172B8584EBAA89E94E7B4651819539B98EBD626172055A
+Duration seconds: 20.3
+Process CPU milliseconds: 250
+Average CPU as percent of one logical core: 1.232
+Peak sampled working set MiB: 56.2
+Logical processors: 12
+Conditions: fresh tray startup, project defaults, monitor session idle

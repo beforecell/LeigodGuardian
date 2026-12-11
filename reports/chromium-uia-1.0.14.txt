@@ -1,0 +1,32 @@
+browser=chrome.exe version=158.0.8127.108 explicitRendererAccessibility=False confirmDialog=False concurrentPause=True
+   clientPid=39696 elevated=False ownElevated=False dpi=144 class=Chrome_WidgetWin_1
+   rendererHwnd=12324780
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=Running
+PASS Chromium control changed to resume during the final process check and was not invoked
+PASS isolated Chromium UI Automation
+
+browser=chrome.exe version=158.0.8127.108 explicitRendererAccessibility=False confirmDialog=False concurrentPause=False
+   clientPid=14416 elevated=False ownElevated=False dpi=144 class=Chrome_WidgetWin_1
+   rendererHwnd=32639852
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=Running
+PASS Chromium UI Automation invoked and independently verified one simulated pause
+PASS isolated Chromium UI Automation
+
+browser=chrome.exe version=158.0.8127.108 explicitRendererAccessibility=True confirmDialog=True concurrentPause=False
+   clientPid=25228 elevated=False ownElevated=False dpi=144 class=Chrome_WidgetWin_1
+   rendererHwnd=23989872
+   uiaStage=obtain-root begin
+   uiaStage=obtain-root end present=True
+   uiaStage=find-exact begin
+   uiaStage=find-exact end exactKnownLabels=1
+   uiaStage=classify end state=Running
+PASS Chromium UI Automation invoked and independently verified one simulated pause
+PASS isolated Chromium UI Automation

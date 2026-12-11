@@ -1,0 +1,5 @@
+Result after reset: Unverified, last state: Running.
+Loopback HTTP reachable before dispatch; connection reset during POST; Chromium fetch rejected.
+Unverified result; 1 pause request; 0 resume requests; state remained running.
+PASS website fixture: offline
+PASS Chromium website reports unverified and sends one action when its test HTTP service disconnects

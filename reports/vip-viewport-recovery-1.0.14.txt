@@ -1,0 +1,4 @@
+No action while the status bar was offscreen; one verified pause after scrolling back.
+PASS website fixture: scrolled
+PASS Chrome offscreen status bar refuses dispatch and recovers the same page
+Created TensorFlow Lite XNNPACK delegate for CPU.

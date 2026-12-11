@@ -1,0 +1,7 @@
+No action while Chrome was minimized; one verified pause after the original page returned.
+PASS website fixture: minimized-recovery
+A reloaded document received no action.
+PASS website fixture: minimized-replacement
+PASS a minimized Chrome window retains only its original page's automatic pause
+Created TensorFlow Lite XNNPACK delegate for CPU.
+Created TensorFlow Lite XNNPACK delegate for CPU.

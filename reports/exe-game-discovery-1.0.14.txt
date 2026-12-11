@@ -1,0 +1,8 @@
+Candidate EXE SHA256=2BC7844BB1EDFE1DBE172B8584EBAA89E94E7B4651819539B98EBD626172055A
+User settings hash matched: true
+PASS final EXE launched, window DPI=144, w=778 h=733
+PASS default game recommendations found the actual Steam-directory process and filtered the same-named ordinary process
+PASS selecting the real candidate saved its exact executable path and showed it as running
+PASS a normal process exit changed the dashboard to stopped while the same-named ordinary process remained running
+PASS the release dashboard recognized a new process after restart with automatic pause disabled
+Published EXE hash verified against the tested copy.

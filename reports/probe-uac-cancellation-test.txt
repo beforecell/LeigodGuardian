@@ -1,0 +1,4 @@
+Fixture replaced Start-Process; no UAC was requested.
+Starting the explicitly approved read-only diagnostic.
+Windows canceled the elevation request before the diagnostic started.
+Exit code=6

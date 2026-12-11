@@ -1,0 +1,27 @@
+# User and runtime data
+/data/*
+!/data/.gitkeep
+/build/*
+!/build/.gitkeep
+/references/
+/.vs/
+/bin/
+/obj/
+/.env
+/.env.*
+/archive-auth/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.tmp
+*.nupkg
+*.zip
+*.log
+!/reports/*.log
+Cookies*
+Login Data*
+Local State
+User Data/
+*.exe
+!/LeigodGuardian.exe

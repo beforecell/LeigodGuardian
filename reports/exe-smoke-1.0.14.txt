@@ -1,0 +1,14 @@
+Candidate EXE SHA256=2BC7844BB1EDFE1DBE172B8584EBAA89E94E7B4651819539B98EBD626172055A
+User settings hash matched: true
+PASS final EXE launched, window DPI=144, w=778 h=733
+PASS duplicate EXE stopped with single-instance exit code
+PASS automatic pause toggle updated JSON and restored the initial setting
+PASS optional website mode updated JSON, gated desktop OCR and restored the initial mode
+PASS per-user startup path and --tray argument added and removed by settings
+PASS game manager opens, adds a process and persists its selection
+PASS test left startup disabled
+PASS closing the dashboard hid the window while the process remained running
+PASS Explorer reports the guardian tray icon rectangle
+PASS WinForms tray double-click callback reopened the dashboard
+PASS clean restart in tray mode retained settings
+Published EXE hash verified against the tested copy.
